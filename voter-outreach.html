@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voter Outreach Redesign | Art Phung</title>
+<meta name="description" content="Case study: Voter Outreach Redesign.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar top">
+  <a class="brand" href="index.html"><strong>ART PHUNG</strong><span>UX DESIGNER</span></a>
+  <nav><a href="mailto:artphung@proton.me">Email</a></nav>
+</header>
+<main id="main">
+<div class="case">
+<nav class="side" aria-label="Case study"><a href="index.html">BACK</a><a href="#intro">Intro</a><a href="#problem">Problem</a><a href="#solution">Solution</a></nav>
+<article>
+<p class="meta">Universe - In Production</p>
+<h1>Voter Outreach Redesign</h1>
+<p>By redesigning Universe’s voter outreach management tool and standardizing tool layouts across the app, cognitive load on users was reduced, simplifying the onboarding experience and reducing work for customer support staff.</p>
+<img class="" src="images/voter-hero.png" width="695" height="330" alt="Redesigned voter outreach screen" loading="lazy">
+<dl class="facts"><div><dt>ROLE</dt><dd>Research Analyst<br>UX and UI Designer</dd></div><div><dt>DELIVERABLES</dt><dd>Wireframes<br>Micro-Interactions<br>Prototyping</dd></div></dl>
+
+<section id="intro"><p class="eyebrow">INTRO</p><h2>The importance of a campaign tool</h2>
+<p>Canvassing initiatives where voters are contacted by phone, mail, or in-person are the centerpiece of modern political campaigns, especially for down-ballot elections. Yet these campaigns are likely to lack the technology to amass and organize voter data, and are more likely to rely on unskilled volunteer labor. Canvassing apps tend to be overly complicated and difficult to use, particularly for older people, leading to a steep learning curve, many errors, and slowness of use. Universe App includes a Voter Outreach Dashboard geared towards the unique needs of campaign organizers.</p></section>
+
+<section id="problem"><p class="eyebrow">THE PROBLEM</p><h2>Transitioning from a native app to an in-browser experience</h2>
+<p>One of Universe’s product roadmap goals for 2025 was to migrate the current native app into an in-browser experience. This provided a north-star goal for the design team to perform an audit of Universe as well as identify and fix any issues before it transitions to a fully responsive app.</p>
+<p>In addition, the layout of the voter management tool was designed during the early stages of app development and had not been updated. It was due for a renovation.</p>
+<p>In the audit, I identified visual problems and user and staff issues with the Voter Outreach Tool that not only held the app back from becoming browser-friendly but also impacted the user experience and brand consistency.</p>
+<p><b>There were two visual problems with the voter outreach tool:</b></p>
+<ol class="two"><li><span class="num">1</span><p>The grid layout did not match that of other tools in the app created subsequently.</p></li><li><span class="num">2</span><p>Other tools within the app used distinct visuals to convey their purpose to users, but the voter outreach tool lacked these visual elements.</p></li></ol>
+<h2>Refining the problem</h2>
+<p><b>There were also user and staff-based issues that made redesigning the voter outreach tool a priority.</b></p>
+<p>We found that campaign support staff spent 15% of their time supporting users who had problems navigating the non-intuitive voter outreach tool. A more effective design would free up staff capacity, allowing them to spend more time on maximizing campaign effectiveness. When I dove deeper into these issues, I found two user-based problems:</p>
+<div class="annotated"><img class="" src="images/voter-before.png" width="610" height="398" alt="Previous voter tool with statistics on the left and a map on the right" loading="lazy">
+<ol><li><span class="num pink">1</span><div><p>Searching and browsing specific audiences was not intuitive. This search did not give a clear indicator of what the search can do. In reality, this search button can only conduct audience searches.</p></div></li><li><span class="num yellow">2</span><div><p>Multiple stacked horizontal navigation bars/sections confused users when trying to navigate between the audience navigation and the individual audience management navigation.</p></div></li></ol></div></section>
+
+<section id="solution"><p class="eyebrow">THE SOLUTION</p><h2>Addressing the structure</h2>
+<p>I used wireframes to explore what an appropriate layout would look like. Below is the final outline of the new layout.</p>
+<img class="" src="images/wireframe.png" width="727" height="449" alt="Wireframe showing the new layout" loading="lazy">
+<ol class="two"><li><span class="num pink">1</span><div><h3>CTA Reduction</h3><p>Reduced the overload of buttons at the top of the tool. It presented too many CTAs for the user, which added confusion.</p></div></li><li><span class="num pink">2</span><div><h3>Applying a grid</h3><p>Implemented a column layout that matched that of the volunteer tool to standardize it with the rest of the app.</p></div></li><li><span class="num pink">3</span><div><h3>Defining the search bar</h3><p>Shifted the search bar to be above the audience list and matched the column width to achieve best practices re: component hierarchy, making the search bar’s intended use more explicit.</p></div></li><li><span class="num pink">4</span><div><h3>Eliminating a horizontal navigation element</h3><p>Moved the audience list from the frame’s top to the leftmost column, giving a more natural user flow of selecting an audience parameter on the left and viewing data on the right. The average American user reads from left to right.</p></div></li></ol>
+<h2>Adding distinct visuals to convey the tool's purpose</h2>
+<p>Clipboards and lined paper gave a nod to the purpose of the volunteer tool, and financial book paper alluded to the fundraising tool’s purpose, but the voter outreach tool lacked visual distinction. By doing a mind map, I was able to identify visual imagery connected to the word “vote.”</p>
+<figure><img class="" src="images/mind-map.png" width="737" height="539" alt="Mind map of imagery connected to voting" loading="lazy"><figcaption>Words in blue were viable options to use as imagery. The ones in bold were the most compelling. Purple indicated ideas that might be nice to add in the future.</figcaption></figure>
+<h2>Visual Design Elements</h2>
+<p>The ultimate goal of the voter management tool is to reach as many voters as possible, thus amassing a maximum number of ballots. To get there, the campaign team huddles around a whiteboard to strategize. I wanted to honor the essence of this tool’s true impact and subtly appeal to emotions using distinct visuals.</p>
+<div class="pair"><figure><img class="" src="images/whiteboard.png" width="277" height="173" alt="Whiteboard frame" loading="lazy"><figcaption>Added whiteboard imagery to frame all of the component/content elements of the app.</figcaption></figure><figure><img class="" src="images/audience-card.png" width="321" height="134" alt="Audience card with ballot marks" loading="lazy"><figcaption>Changed visuals of audience cards from outer space to voter ballots.</figcaption></figure></div>
+<figure class="ballot"><img class="" src="images/ballot-box.png" width="246" height="232" alt="Blue ballot box with an envelope" loading="lazy"><figcaption>Added ballot box component on the top left corner to anchor the page (with a micro interaction over the hover).</figcaption></figure>
+<h2>Voter outreach 2.0</h2><p>Here are the final designs!</p>
+<img class="" src="images/voter-final.png" width="805" height="497" alt="Final redesigned voter outreach screen" loading="lazy">
+<p>The voter outreach tool now aligns more closely with the rest of the app, matching the volunteer management and fundraising tools. With the new designs in production, the expected results are that it will clear up some of the confusion due to the previous layout hierarchy, and because the layout is similar across the app, users will be primed and more familiar with how the app reads. These are the first steps in making changes that reduce the staff load when users get stuck with the functionality of the tool. With brand consistency aligned, it increases trust in Universe.</p></section>
+</article></div>
+</main>
+<footer class="bar bottom">
+  <p><span class="wide">Designed and Shipped through Figma &nbsp; <b>by: ART PHUNG</b></span><b class="narrow">AP</b></p>
+  <nav><a href="https://www.linkedin.com/in/artphung/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:artphung@proton.me">Email</a></nav>
+</footer>
+</body>
+</html>
