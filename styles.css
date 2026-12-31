@@ -73,8 +73,8 @@ article>h2{margin-top:64px}
 .brand:hover,.card:hover{text-decoration:none;color:inherit}
 .brand:hover>*,.brand:focus-visible>*,.card:hover>*,.card:focus-visible>*{transform:translateY(4px);filter:drop-shadow(0 2px 3px rgba(0,0,0,.14))}
 @media (prefers-reduced-motion:reduce){.brand>*,.card>*{transition:none}.brand:hover>*,.brand:focus-visible>*,.card:hover>*,.card:focus-visible>*{transform:none}}
-/* Header nav links use the same hover */
-.top nav a>span{display:inline-block;transition:transform .2s ease,filter .2s ease}
-.top nav a:hover{text-decoration:none;color:inherit}
-.top nav a:hover>span,.top nav a:focus-visible>span{transform:translateY(4px);filter:drop-shadow(0 2px 3px rgba(0,0,0,.14))}
-@media (prefers-reduced-motion:reduce){.top nav a>span{transition:none}.top nav a:hover>span,.top nav a:focus-visible>span{transform:none}}
+/* All navigation links use the same hover */
+nav a>span{display:inline-block;transition:transform .2s ease,filter .2s ease}
+nav a:hover{text-decoration:none;color:inherit}
+nav a:hover>span,nav a:focus-visible>span{transform:translateY(4px);filter:drop-shadow(0 2px 3px rgba(0,0,0,.14))}
+@media (prefers-reduced-motion:reduce){nav a>span{transition:none}nav a:hover>span,nav a:focus-visible>span{transform:none}}
