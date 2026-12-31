@@ -127,7 +127,7 @@ figure>a>img{cursor:zoom-in}
 .dm[hidden]{display:none}
 .design main :is(section,article,figure,.card,.side,h1,h2,h3,p,ul,ol,img){outline:1px dashed var(--pink);outline-offset:0}
 .dm-grid{position:fixed;inset:0;pointer-events:none;z-index:5}
-.dm-grid i{position:absolute;top:0;bottom:0;background:rgba(32,115,237,.08);border-inline:1px solid rgba(32,115,237,.35)}
+.dm-grid i{position:absolute;top:0;bottom:0;background:rgba(26,102,214,.08);border-inline:1px solid rgba(26,102,214,.35)}
 .dm-tip{display:none;position:fixed;z-index:6;padding:2px 8px;border-radius:6px;background:var(--slate1);color:#fff;font:600 12px/1.6 ui-monospace,monospace;pointer-events:none;white-space:nowrap}
 @media (max-width:600px){.bottom{flex-wrap:wrap}}
 /* Keep the footer at the bottom edge on short pages */
