@@ -157,3 +157,7 @@ article>section,.exp,#intro,#tools,#skills{scroll-margin-top:89px}
 @media (prefers-reduced-motion:reduce){.dm-switch i::after{transition:none}}
 .top{z-index:6}.dm-tip{z-index:7}
 @media (max-width:360px){.dm-short{position:absolute;left:-9999px}.dm-switch{min-width:48px;justify-content:center}}
+/* Footer icon links */
+.bottom nav{gap:8px}
+.bottom nav a{min-width:44px;justify-content:center}
+.bottom nav svg{display:block}
