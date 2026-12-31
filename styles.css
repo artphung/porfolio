@@ -133,3 +133,7 @@ figure>a>img{cursor:zoom-in}
 .dm-tip{display:none;position:fixed;z-index:6;padding:2px 8px;border-radius:6px;background:var(--slate1);color:#fff;font:600 12px/1.6 ui-monospace,monospace;pointer-events:none;white-space:nowrap}
 @media (prefers-reduced-motion:reduce){.flip img{transition:none}}
 @media (max-width:600px){.bottom{flex-wrap:wrap}}
+/* Keep the footer at the bottom edge on short pages */
+body{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
+main{flex:1 0 auto}
+.bar{flex-shrink:0}
