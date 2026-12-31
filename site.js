@@ -34,8 +34,8 @@ if(zoomable.length&&window.HTMLDialogElement){
 }
 
 // Designer mode
-const btn=document.querySelector('.dm');
-if(btn){
+const btns=$('.dm');
+if(btns.length){
   const tip=document.createElement('div'); tip.className='dm-tip'; tip.setAttribute('aria-hidden','true'); document.body.append(tip);
   // Column overlay, measured from the page's own layout
   const grid=document.createElement('div'); grid.className='dm-grid'; grid.setAttribute('aria-hidden','true'); document.body.append(grid);
@@ -49,7 +49,7 @@ if(btn){
     });
   };
   addEventListener('resize',draw); addEventListener('load',draw);
-  const apply=on=>{document.documentElement.classList.toggle('design',on);draw();btn.setAttribute('aria-pressed',on);if(!on)tip.style.display='none';
+  const apply=on=>{document.documentElement.classList.toggle('design',on);draw();btns.forEach(b=>b.setAttribute('aria-pressed',on));if(!on)tip.style.display='none';
     try{localStorage.setItem('design',on?'1':'')}catch(e){}};
   const show=el=>{
     if(!document.documentElement.classList.contains('design')||!el||!el.closest||el===document.body)return;
@@ -61,8 +61,7 @@ if(btn){
   };
   addEventListener('pointerover',e=>show(e.target)); addEventListener('focusin',e=>show(e.target));
   addEventListener('scroll',()=>tip.style.display='none',{passive:true});
-  btn.addEventListener('click',()=>apply(!document.documentElement.classList.contains('design')));
-  btn.hidden=false;
+  btns.forEach(b=>{b.addEventListener('click',()=>apply(!document.documentElement.classList.contains('design')));b.hidden=false});
   try{if(localStorage.getItem('design'))apply(true)}catch(e){}
 }
 })();
