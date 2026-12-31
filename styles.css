@@ -48,3 +48,12 @@ figcaption{font-size:14px;margin-top:12px}
  .intro{flex-direction:column;align-items:center}.pillars{text-align:left;flex:none;width:100%;max-width:400px}.intro div{max-width:400px}}
 @media (max-width:600px){.bar{padding:8px 16px}.brand span,.wide{display:none}.narrow{display:inline}
  .intro,.case{padding:48px 16px}.work{padding:48px 16px 64px}.two{grid-template-columns:1fr}.pair{flex-direction:column;align-items:stretch}h1{font-size:28px}}
+
+article ul{padding-left:20px}
+.stack li{flex-direction:column;gap:8px}
+.three{grid-template-columns:repeat(3,1fr)}
+.compare{font-size:14px}
+.link{text-decoration:underline;display:inline-block;min-height:44px}
+.card img{aspect-ratio:458/216;object-fit:cover}
+@media (max-width:600px){.three{grid-template-columns:1fr}}
+article>h2{margin-top:64px}
