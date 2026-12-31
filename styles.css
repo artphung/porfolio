@@ -1,4 +1,4 @@
-:root{--slate1:#3e4449;--slate4:#c9d7e3;--slate6:#fbfcfd;--blue:#2073ed;--green:#006737;--pink:#f700a8;--yellow:#f8c053}
+:root{--slate1:#3e4449;--slate4:#c9d7e3;--slate6:#fbfcfd;--blue:#1a66d6;--green:#006737;--pink:#f700a8;--yellow:#f8c053}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
