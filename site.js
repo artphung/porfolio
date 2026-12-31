@@ -15,9 +15,6 @@ if(links.length){
 // Before / after slider
 $('.ba').forEach(f=>{const r=f.querySelector('input');const set=()=>f.style.setProperty('--pos',r.value+'%');r.addEventListener('input',set);set()});
 
-// Portrait swap
-$('.flip').forEach(b=>b.addEventListener('click',()=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')));
-
 // Zoom viewer (without JavaScript the link still opens the image)
 const zoomable=$('figure>a').filter(a=>a.querySelector('img'));
 if(zoomable.length&&window.HTMLDialogElement){
@@ -40,10 +37,22 @@ if(zoomable.length&&window.HTMLDialogElement){
 const btn=document.querySelector('.dm');
 if(btn){
   const tip=document.createElement('div'); tip.className='dm-tip'; tip.setAttribute('aria-hidden','true'); document.body.append(tip);
-  const apply=on=>{document.body.classList.toggle('design',on);btn.setAttribute('aria-pressed',on);if(!on)tip.style.display='none';
+  // Column overlay, measured from the page's own layout
+  const grid=document.createElement('div'); grid.className='dm-grid'; grid.setAttribute('aria-hidden','true'); document.body.append(grid);
+  const draw=()=>{
+    grid.textContent=''; if(!document.documentElement.classList.contains('design'))return;
+    const seen=new Set();
+    $('.case>*, .work>.card').forEach(el=>{
+      const r=el.getBoundingClientRect(), x=Math.round(r.left), w=Math.round(r.width);
+      if(!w||seen.has(x+':'+w))return; seen.add(x+':'+w);
+      const col=document.createElement('i'); col.style.left=x+'px'; col.style.width=w+'px'; grid.append(col);
+    });
+  };
+  addEventListener('resize',draw); addEventListener('load',draw);
+  const apply=on=>{document.documentElement.classList.toggle('design',on);draw();btn.setAttribute('aria-pressed',on);if(!on)tip.style.display='none';
     try{localStorage.setItem('design',on?'1':'')}catch(e){}};
   const show=el=>{
-    if(!document.body.classList.contains('design')||!el||!el.closest||el===document.body)return;
+    if(!document.documentElement.classList.contains('design')||!el||!el.closest||el===document.body)return;
     const c=getComputedStyle(el), r=el.getBoundingClientRect();
     tip.textContent=`${el.tagName.toLowerCase()} · ${parseFloat(c.fontSize)}px / ${c.fontWeight} · ${Math.round(r.width)}×${Math.round(r.height)}`;
     tip.style.display='block';
@@ -52,7 +61,7 @@ if(btn){
   };
   addEventListener('pointerover',e=>show(e.target)); addEventListener('focusin',e=>show(e.target));
   addEventListener('scroll',()=>tip.style.display='none',{passive:true});
-  btn.addEventListener('click',()=>apply(!document.body.classList.contains('design')));
+  btn.addEventListener('click',()=>apply(!document.documentElement.classList.contains('design')));
   btn.hidden=false;
   try{if(localStorage.getItem('design'))apply(true)}catch(e){}
 }
