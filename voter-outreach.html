@@ -10,12 +10,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="styles.css">
+<script src="site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="bar top">
   <a class="brand" href="index.html"><strong>ART PHUNG</strong><span>UX DESIGNER</span></a>
-  <nav><a href="about.html"><span>About</span></a><a href="mailto:artphung@proton.me"><span>Email</span></a></nav>
+  <nav aria-label="Main"><a href="about.html"><span>About</span></a><a href="mailto:artphung@proton.me"><span>Email</span></a></nav>
 </header>
 <main id="main">
 <div class="case">
@@ -54,13 +55,14 @@
 <div class="pair"><figure><img class="" src="images/whiteboard.png" width="277" height="173" alt="Whiteboard frame" loading="lazy"><figcaption>Added whiteboard imagery to frame all of the component/content elements of the app.</figcaption></figure><figure><img class="" src="images/audience-card.png" width="321" height="134" alt="Audience card with ballot marks" loading="lazy"><figcaption>Changed visuals of audience cards from outer space to voter ballots.</figcaption></figure></div>
 <figure class="ballot"><img class="" src="images/ballot-box.png" width="246" height="232" alt="Blue ballot box with an envelope" loading="lazy"><figcaption>Added ballot box component on the top left corner to anchor the page (with a micro interaction over the hover).</figcaption></figure>
 <h2>Voter outreach 2.0</h2><p>Here are the final designs!</p>
-<img class="" src="images/voter-final.png" width="805" height="497" alt="Final redesigned voter outreach screen" loading="lazy">
+<figure class="ba"><div class="ba-stage"><img src="images/voter-final.png" width="805" height="498" alt="Final redesigned voter outreach screen"><img class="ba-old" src="images/voter-before.png" width="610" height="398" alt="Previous voter tool with statistics on the left and a map on the right"><span class="ba-tag old" aria-hidden="true">Before</span><span class="ba-tag new" aria-hidden="true">After</span></div><input type="range" min="0" max="100" value="50" aria-label="Before and after comparison. Higher values show more of the old design"><figcaption>Drag the slider, or focus it and use the arrow keys.</figcaption></figure>
 <p>The voter outreach tool now aligns more closely with the rest of the app, matching the volunteer management and fundraising tools. With the new designs in production, the expected results are that it will clear up some of the confusion due to the previous layout hierarchy, and because the layout is similar across the app, users will be primed and more familiar with how the app reads. These are the first steps in making changes that reduce the staff load when users get stuck with the functionality of the tool. With brand consistency aligned, it increases trust in Universe.</p></section>
 </article></div>
 </main>
 <footer class="bar bottom">
   <p><span class="wide">Designed on Figma and Shipped through GitHub &nbsp; <b>by: ART PHUNG</b></span><b class="narrow">AP</b></p>
-  <nav><a href="https://www.linkedin.com/in/artphung/" target="_blank" rel="noopener"><span>LinkedIn</span></a><a href="mailto:artphung@proton.me"><span>Email</span></a></nav>
+  <button class="dm" type="button" aria-pressed="false" hidden>Designer mode</button>
+  <nav aria-label="Footer"><a href="https://www.linkedin.com/in/artphung/" target="_blank" rel="noopener"><span>LinkedIn</span></a><a href="mailto:artphung@proton.me"><span>Email</span></a></nav>
 </footer>
 </body>
 </html>

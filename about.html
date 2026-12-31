@@ -10,12 +10,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="styles.css">
+<script src="site.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="bar top">
   <a class="brand" href="index.html"><strong>ART PHUNG</strong><span>UX DESIGNER</span></a>
-  <nav><a href="about.html" aria-current="page"><span>About</span></a><a href="mailto:artphung@proton.me"><span>Email</span></a></nav>
+  <nav aria-label="Main"><a href="about.html" aria-current="page"><span>About</span></a><a href="mailto:artphung@proton.me"><span>Email</span></a></nav>
 </header>
 <main id="main">
 <div class="case">
@@ -23,7 +24,8 @@
 <article class="about">
 <section id="intro">
 <h1>About</h1>
-<img class="headshot" src="images/headshot.webp" width="1536" height="1012" alt="Art smiling, wearing a dark green beanie, a gray sweater and a jade pendant">
+<button class="flip" type="button" aria-pressed="false" aria-label="Portrait of Art. Show the cartoon version"><img class="real" src="images/headshot.webp" width="1536" height="1012" alt="Art smiling, wearing a dark green beanie, a gray sweater and a jade pendant"><img class="toon" src="https://artphung.com/wp-content/uploads/2025/04/World-Is-Burning-Headshot-768x506.png" width="768" height="506" alt=""></button>
+<p class="hint">Hover or tap the photo.</p>
 <h2>Hi! I’m Art, and I use they/them pronouns.</h2>
 <p>Wondering what pronouns are and why I share mine? <a class="link" href="https://www.mypronouns.org/" target="_blank" rel="noopener">Here’s a resource.</a></p>
 <p>I’m an experienced product designer with a deep passion for intuitive user interface design and inclusive user experiences. I bring strong visual design skills, user research capabilities, and an interest in design system structuring. I create scalable, accessible, elegant digital products that center user equity and real-world impact.</p>
@@ -52,7 +54,8 @@
 </main>
 <footer class="bar bottom">
   <p><span class="wide">Designed on Figma and Shipped through GitHub &nbsp; <b>by: ART PHUNG</b></span><b class="narrow">AP</b></p>
-  <nav><a href="https://www.linkedin.com/in/artphung/" target="_blank" rel="noopener"><span>LinkedIn</span></a><a href="mailto:artphung@proton.me"><span>Email</span></a></nav>
+  <button class="dm" type="button" aria-pressed="false" hidden>Designer mode</button>
+  <nav aria-label="Footer"><a href="https://www.linkedin.com/in/artphung/" target="_blank" rel="noopener"><span>LinkedIn</span></a><a href="mailto:artphung@proton.me"><span>Email</span></a></nav>
 </footer>
 </body>
 </html>
