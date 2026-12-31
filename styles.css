@@ -57,3 +57,7 @@ article ul{padding-left:20px}
 .card img{aspect-ratio:458/216;object-fit:cover}
 @media (max-width:600px){.three{grid-template-columns:1fr}}
 article>h2{margin-top:64px}
+.wide-hero{aspect-ratio:16/10;object-fit:cover;width:100%}
+.video{display:block;width:100%;aspect-ratio:16/10;border:0;margin-top:32px}
+.headshot{margin-inline:0;max-width:460px;width:100%}
+.tools{margin-top:48px}.tools h2{font-size:16px;margin-bottom:8px}
